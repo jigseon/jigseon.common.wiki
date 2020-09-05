@@ -8,4 +8,4 @@
 
 * [Visual studio Settings](Visual-Studio-Setting)
 * [Solution 생성](Solution-생성)
-* [debug](debug)
+* [debugging](debugging)
