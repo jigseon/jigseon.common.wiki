@@ -1,3 +1,3 @@
 #### Coding conventions
 
-* [Coding_convetions](C/C++ Coding conventions)
+* [Coding convetions](C/C++-Coding-conventions)
