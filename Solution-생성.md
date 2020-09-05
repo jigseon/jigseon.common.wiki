@@ -31,6 +31,13 @@
 
   * C/C++ -> Command Line
      * `/I ".." /I $(SolutionDir)`
+ 
+  * Build Events -> Post-Build Event
+    ```
+    echo "[*] Copy binary to debuggee..."
+    copy $(TargetPath) x:\
+    echo "[*] Copy binary to debuggee...Done"    
+    ```
 
 ## Lib 파일 사용
   * Add -> NewFilter -> ABC
