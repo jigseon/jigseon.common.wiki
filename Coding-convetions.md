@@ -17,3 +17,14 @@
 
 6. `bool`, `BOOL`, `BOOLEAN`의 타입을 절대 혼용해서 사용하지 않는다.
 
+7. 주석
+    * 주석은 `/* */`이 아닌 `//` or `///`을 사용한다.
+        * e.g
+          ```c++
+          ///
+          /// description
+          ///
+          function();
+
+          function(); // descrption
+          ```
