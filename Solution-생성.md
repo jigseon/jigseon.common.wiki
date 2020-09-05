@@ -18,8 +18,8 @@
      * Output Directory
         * Release(Win32) : `$(SolutionDir)out\x86_release\`
         * Release(x64)   : `$(SolutionDir)out\x64_release\`
-        * debug(Win32)   : `$(SolutionDir)out\x86_release\`
-        * debug(x64)     : `$(SolutionDir)out\x64_release\`
+        * debug(Win32)   : `$(SolutionDir)out\x86_debug\`
+        * debug(x64)     : `$(SolutionDir)out\x64_debug\`
 
   * C/C++ -> General
      * Warning Level : `Level4(/W4)`
