@@ -45,3 +45,6 @@
 
   * Linker -> Command Line
      * `/LIBPATH:$(TargetDir) ABC.lib`
+  
+  * Build dependencies
+     * Lib을 사용해야하는 Solution -> Build Dependencies-> Project Dependencies -> Lib 프로젝트 추가
